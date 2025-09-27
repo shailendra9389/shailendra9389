@@ -1,65 +1,92 @@
-## Hi there 👋
+<!-- Header Banner -->
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:36D1DC,100:5B86E5&height=200&section=header&text=Shailendra%20Pratap%20Singh%20✨&fontSize=45&fontColor=ffffff&fontAlignY=35&animation=fadeIn)
+
 # 👋 Hey, I'm Shailendra Pratap Singh  
 
-💻 B.Tech CSE @ Lovely Professional University (2023–2027)  
-🌱 Passionate about MERN stack, AI, and scalable web apps  
-⚡ Exploring Full-Stack Development, Data Structures & Algorithms, and AI-driven solutions  
+💻 *B.Tech CSE @ Lovely Professional University (2023–2027)*  
+🌱 Passionate about *MERN stack, AI, and scalable full-stack development*  
+⚡ Exploring *Data Structures & Algorithms | AI-powered apps | Web 3D & Digital Twins*  
 
 ---
 
-## 🚀 About Me  
- 
-🌱 Learning: Advanced **DSA, AI integration, and scalable backend design**  
-🤝 Love collaborating on: **Full-Stack projects, AI-powered tools, and open-source contributions**  
-🎯 Vision: To be placement-ready with impactful projects & strong problem-solving skills  
-✨ Belief: *"Code is not just logic, it's creativity in motion."*  
+## 🚀 About Me
+- 🔭 Currently working on: *3D Digital Twin solutions* @ Intellimeta (SDE Intern)  
+- 🌱 Learning: *Advanced DSA, Prisma, AI APIs, scalable backend design*  
+- 🤝 Love collaborating on: *Full-Stack projects, AI-driven tools, open source*  
+- 🎯 Vision: To be *placement-ready with impactful projects & strong problem-solving*  
+- ✨ Belief: *"Code is not just logic, it's creativity in motion."*  
 
 ---
 
-## 🛠️ Tech Arsenal  
+## 🛠 Tech Arsenal  
 
 ### 💻 Languages & Frameworks  
-Python | C++ | C | JavaScript | React.js | Node.js | Express.js | Next.js | Tailwind CSS | Redux  | HMI
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffb400?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DBFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
 
-### 🗄️ Databases  
-MongoDB | SQL | PostgreSQL | Supabase  
+### 🗄 Databases  
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### ⚙️ Tools & Platforms  
-Git | GitHub | VS Code | Figma | Replit | Linux | Clerk Authentication  | LINUX 
+### ⚙ Tools & Platforms  
+![Git](https://img.shields.io/badge/Git-F1502F?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VSCode-0078d7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
 ## 📌 Highlighted Projects  
 
-🔹 **[Formify.ai](https://github.com/shailendra9389/formify.ai.git)** – AI-powered form builder with analytics & payments (React.js, Node.js, Next.js, Supabase)  
-🔹 **[AI Career Coach](https://github.com/shailendra9389/carrer-coach)** – Career guidance platform with Gemini API, Prisma ORM, and PostgreSQL  
-🔹 **Fire Safety Website** – Secured 5th place in Web-a-thon (50+ teams) using Next.js, Tailwind, Supabase  
+🔹 **[Formify.ai](https://github.com/shailendra9389/formify.ai.git)** – AI-powered form builder with analytics & payments  
+🔹 **[AI Career Coach](https://github.com/shailendra9389/carrer-coach)** – Career guidance platform with Gemini API & Prisma ORM  
+
+🔹 **[Style-Quiz-Bot](https://github.com/shailendra9389/style-quiz-bot)** – Interactive style quiz bot built with Python, HTML, CSS, and JS :contentReference[oaicite:0]{index=0}  
+🔹 **[COVID-19 Tracker](https://github.com/shailendra9389/Covid-19)** – Python-based COVID-19 data visualization & analysis tool  
+
 
 (👉 Check my pinned repositories for details!)  
 
 ---
 
 ## 🏆 Achievements  
-- 💡 Solved **400+ DSA problems** on LeetCode and **100+ problems** on GeeksforGeeks  
-- 🥇 Hackathon: **5th place** in Web-a-thon with 50+ teams  
+- 💡 Solved **300+ DSA problems** on LeetCode and **100+ on GeeksforGeeks**  
+- 🥇 5th place in Web-a-thon (50+ teams) with Next.js, Tailwind & Supabase  
 - 🎓 Certifications:  
-  - JavaScript & React.js (Feb 2024)  
-  - MongoDB Authentication & Authorization (June 2025)  
+  • JavaScript & React.js (Feb 2024)  
+  • MongoDB Authentication & Authorization (June 2025)  
 
 ---
 
 ## 📊 GitHub Analytics  
 
-![Shailendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=shailendra9389&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shailendra9389&layout=compact&theme=tokyonight)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shailendra9389&theme=tokyonight)  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shailendra9389&show_icons=true&theme=tokyonight" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shailendra9389&layout=compact&theme=tokyonight" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shailendra9389&theme=tokyonight" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-activity-graph.vercel.app/graph?username=shailendra9389&theme=tokyo-night&hide_border=true" />
+</p>
 
 ---
 
 ## 🌐 Let’s Connect  
-🔗 [LinkedIn](https://www.linkedin.com/in/sps54kh4/)  
-💻 [GitHub](https://github.com/shailendra9389)  
-📧 [Email](mailto:sps976130@gmail.com)  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sps54kh4/)  
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/shailendra9389)  
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sps976130@gmail.com)  
 
 ---
 
@@ -72,4 +99,3 @@ def journey():
         print("✨", step)
 
 journey()
-
