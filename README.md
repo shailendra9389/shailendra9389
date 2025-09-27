@@ -10,8 +10,8 @@
 ---
 
 ## 🚀 About Me
-- 🔭 Currently working on: *3D Digital Twin solutions* @ Intellimeta (SDE Intern)  
-- 🌱 Learning: *Advanced DSA, Prisma, AI APIs, scalable backend design*  
+
+- 🌱 Learning: *Advanced DSA, Prisma, AI APIs, scalable backend design,  Data Science & ML*  
 - 🤝 Love collaborating on: *Full-Stack projects, AI-driven tools, open source*  
 - 🎯 Vision: To be *placement-ready with impactful projects & strong problem-solving*  
 - ✨ Belief: *"Code is not just logic, it's creativity in motion."*  
@@ -57,7 +57,7 @@
 ---
 
 ## 🏆 Achievements  
-- 💡 Solved **300+ DSA problems** on LeetCode and **100+ on GeeksforGeeks**  
+- 💡 Solved **400+ DSA problems** on LeetCode and **100+ on GeeksforGeeks**  
 - 🥇 5th place in Web-a-thon (50+ teams) with Next.js, Tailwind & Supabase  
 - 🎓 Certifications:  
   • JavaScript & React.js (Feb 2024)  
